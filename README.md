@@ -16,5 +16,5 @@ Estas aplicaciones pueden ejecutarse de forma independiente o encadenadas median
 
 Los archivos `.jar` generados se encuentran en el directorio:
 
-##Resultado
+## Resultado
 <img width="1474" height="589" alt="image" src="https://github.com/user-attachments/assets/0f365d7d-0d2a-4acc-b70f-0376b1e85346" />
